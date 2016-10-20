@@ -1,4 +1,5 @@
 CIMI Flow:
+
 1. Goals
 CPT formulates goals for the building cycle
 2. Planning
